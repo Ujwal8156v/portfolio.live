@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ujwal8156v.github.io/portfolio.live/sitemap.xml
